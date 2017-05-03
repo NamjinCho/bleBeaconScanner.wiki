@@ -55,8 +55,6 @@
 >|  protected String instance | this variable means Instance of Eddystone UID when beaconType is 1   |
 >|  protected String url | this variable means url of Eddystone UID when beaconType is 1 |
 >|  public static Beacon fromScanData (byte[] scanData, int rssi) | Construct an Beacon from a Bluetooth LE packet collected by Android's Bluetooth APIs   |
-</br>
-</br>
 > You can read other information at Our Source Code
 ## Copyright
 > We made this code using Source Code of radiusnetworks.com
