@@ -48,17 +48,15 @@
 >    }
 >```
 >### Information of Beacon Class
->|  Variable |Description|
+>|  Variables and Method |Description|
 >|---|---|
 >|  protected int beaconType | this variable means type of beacon ex) beaconType 1 means Eddystone UID Beacon   |
 >|  protected String nameSpace | this variable means UID of Eddyston UID when beaconType is 1   |
 >|  protected String instance | this variable means Instance of Eddystone UID when beaconType is 1   |
 >|  protected String url | this variable means url of Eddystone UID when beaconType is 1 |
+>|  public static Beacon fromScanData (byte[] scanData, int rssi) | Construct an Beacon from a Bluetooth LE packet collected by Android's Bluetooth APIs   |
 </br>
 </br>
->|  Method |Description|
->|---|---|
->|  public static Beacon fromScanData (byte[] scanData, int rssi)| Construct an Beacon from a Bluetooth LE packet collected >by Android's Bluetooth APIs |
 > You can read other information at Our Source Code
 ## Copyright
 > We made this code using Source Code of radiusnetworks.com
