@@ -39,7 +39,8 @@
 >You can use 'onLeScan' to detect any beacon from the scanned data.
 >```
 >    @Override
->      public void onLeScan(final BluetoothDevice newDeivce, final int newRssi,final byte[] newScanRecord) {
+>      public void onLeScan(final BluetoothDevice newDeivce, final int newRssi
+>                    ,final byte[] newScanRecord) {
 > 	ScannedDevice device = ScannedDevice(newDevice, rssi, scanRecord, now);
 > 	if(device.getBeacon().getBeaconType == 0 || 1 || 2)
 > 		// 0 is  Ibeacon
